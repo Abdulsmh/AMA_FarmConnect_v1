@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketplace | AMA FarmConnect</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 h-16 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-tractor text-green-600 text-2xl mr-2"></i>
+                <span class="font-bold text-xl text-green-800">AMA FarmConnect</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-green-600">Home</a>
+                <a href="#" class="text-green-600 font-semibold">Marketplace</a>
+                <a href="#" class="hover:text-green-600">Sell as Farmer</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+    <section class="bg-white py-10 border-b">
+        <div class="max-w-7xl mx-auto px-4">
+            <h1 class="text-3xl md:text-4xl font-bold mb-2">Marketplace</h1>
+            <p class="text-gray-600">
+                Buy fresh farm produce directly from verified Nigerian farmers
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+    <section class="py-6">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row gap-4">
+            <input type="text" placeholder="Search tomatoes, rice, yam..."
+                class="flex-1 p-3 rounded-lg border focus:ring-2 focus:ring-green-600" />
+            <button class="bg-green-600 text-white px-6 py-3 rounded-lg hover:bg-green-700">
+                <i class="fas fa-search mr-2"></i> Search
+            </button>
+        </div>
+    </section>
+
+    <!-- ================= MAIN ================= -->
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-4 gap-8">
+
+            <!-- FILTERS -->
+            <aside class="bg-white p-6 rounded-xl shadow h-fit">
+                <h2 class="font-semibold text-lg mb-4">Filters</h2>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold mb-2">Category</h3>
+                    <div class="space-y-2 text-sm">
+                        <label><input type="checkbox" class="mr-2"> Vegetables</label><br />
+                        <label><input type="checkbox" class="mr-2"> Grains</label><br />
+                        <label><input type="checkbox" class="mr-2"> Tubers</label><br />
+                        <label><input type="checkbox" class="mr-2"> Fruits</label>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <h3 class="font-semibold mb-2">Location</h3>
+                    <select class="w-full p-2 border rounded-lg">
+                        <option>All States</option>
+                        <option>Kano</option>
+                        <option>Benue</option>
+                        <option>Oyo</option>
+                        <option>Plateau</option>
+                    </select>
+                </div>
+
+                <button class="w-full bg-green-600 text-white py-2 rounded-lg">
+                    Apply Filters
+                </button>
+            </aside>
+
+            <!-- PRODUCTS -->
+            <main class="lg:col-span-3">
+                <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+                <!-- PAGINATION -->
+                <div class="flex justify-center mt-10 space-x-2">
+                    <button onclick="changePage(1)" class="px-4 py-2 border rounded-lg">1</button>
+                    <button onclick="changePage(2)" class="px-4 py-2 border rounded-lg">2</button>
+                    <button onclick="changePage(3)" class="px-4 py-2 border rounded-lg">3</button>
+                    <button onclick="changePage(4)" class="px-4 py-2 border rounded-lg">4</button>
+                    <button onclick="nextPage()" class="px-4 py-2 border rounded-lg">Next</button>
+                </div>
+            </main>
+
+        </div>
+    </section>
+
+    <!-- ================= TODAY’S HARVEST ================= -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Today’s Harvest</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-gray-50 p-5 rounded-xl shadow">Onions – Kano – ₦22,000</div>
+                <div class="bg-gray-50 p-5 rounded-xl shadow">Maize – Oyo – ₦38,000</div>
+                <div class="bg-gray-50 p-5 rounded-xl shadow">Pepper – Plateau – ₦7,200</div>
+                <div class="bg-gray-50 p-5 rounded-xl shadow">Garden Eggs – Kaduna – ₦6,500</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FARMER SPOTLIGHT ================= -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Farmer Spotlight</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow">Alh. Musa – Rice & Maize – Kano</div>
+                <div class="bg-white p-6 rounded-xl shadow">Funke garba – Vegetables – Oyo</div>
+                <div class="bg-white p-6 rounded-xl shadow">Samuel yasir – Yam – Benue</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MARKET PRICES ================= -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Today’s Market Prices</h2>
+            <table class="w-full border">
+                <tr class="bg-gray-100">
+                    <th class="p-3 text-left">Produce</th>
+                    <th class="p-3 text-left">Market</th>
+                    <th class="p-3 text-left">Price</th>
+                </tr>
+                <tr class="border-t">
+                    <td class="p-3">Tomatoes</td>
+                    <td class="p-3">Kano</td>
+                    <td class="p-3">₦18,500</td>
+                </tr>
+                <tr class="border-t">
+                    <td class="p-3">Rice</td>
+                    <td class="p-3">Ibadan</td>
+                    <td class="p-3">₦43,000</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-8 text-center">Marketplace FAQs</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow">Can I buy in bulk? Yes.</div>
+                <div class="bg-white p-6 rounded-xl shadow">How do I contact farmers? Via WhatsApp.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-800 text-gray-300 py-10 text-center">
+        <p class="font-bold text-white">AMA FarmConnect</p>
+        <p>Connecting Nigerian farmers to buyers</p>
+        <p class="text-sm mt-2">© 2025 AMA FarmConnect</p>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        const products = [
+            { name: "Fresh Tomatoes", location: "Kano", price: "₦18,000", image: "https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2" },
+            { name: "Local Rice", location: "Niger", price: "₦42,000", image: "rice.webp" },
+            { name: "White Yam", location: "Benue", price: "₦2,500", image: "yam.webp" },
+            { name: "Pepper", location: "Plateau", price: "₦7,000", image: "pepper.webp" },
+            { name: "Maize", location: "Oyo", price: "₦38,000", image: "maize.webp" },
+            { name: "Onions", location: "Kano", price: "₦22,000", image: "https://images.unsplash.com/photo-1582284540020-8acbe03f4924" },
+            { name: "Garden Eggs", location: "Kaduna", price: "₦6,500", image: "https://images.unsplash.com/photo-1592924357228-91a4daadcfea" },
+            { name: "Beans", location: "Katsina", price: "₦32,000", image: "beans.webp" },
+            { name: "Cassava", location: "Benue", price: "₦15,000", image: "cassava.webp" },
+            { name: "Sweet Potatoes", location: "Plateau", price: "₦1,800", image: "sweetPotatoes.webp" },
+            { name: "Millet", location: "Jigawa", price: "₦29,000", image: "millet.webp" },
+            { name: "Sorghum", location: "Zamfara", price: "₦27,000", image: "sorghum.webp" }
+        ];
+
+        const itemsPerPage = 6;
+        let currentPage = 1;
+
+        function displayProducts(page) {
+            const grid = document.getElementById("productGrid");
+            grid.innerHTML = "";
+
+            const start = (page - 1) * itemsPerPage;
+            const end = start + itemsPerPage;
+            const pageProducts = products.slice(start, end);
+
+            pageProducts.forEach(product => {
+                grid.innerHTML += `
+        <div class="bg-white rounded-xl shadow hover:shadow-xl transition">
+          <img src="${product.image}" class="h-48 w-full object-cover rounded-t-xl">
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">${product.name}</h3>
+            <p class="text-sm text-gray-500">📍 ${product.location}</p>
+            <p class="mt-2 font-semibold text-green-700">${product.price}</p>
+            <button class="mt-4 border border-green-600 text-green-600 px-3 py-1 rounded-lg hover:bg-green-50">
+              <i class="fas fa-shopping-cart mr-1"></i> Add to Cart
+            </button>
+          </div>
+        </div>
+      `;
+            });
+        }
+
+        function changePage(page) {
+            currentPage = page;
+            displayProducts(currentPage);
+        }
+
+        function nextPage() {
+            const totalPages = Math.ceil(products.length / itemsPerPage);
+            if (currentPage < totalPages) {
+                currentPage++;
+                displayProducts(currentPage);
+            }
+        }
+
+        // Initial load
+        displayProducts(currentPage);
+    </script>
+
+
+</body>
+
+</html>

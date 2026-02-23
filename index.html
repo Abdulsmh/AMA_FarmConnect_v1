@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMA FarmConnect - Fresh From Farm to Table</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <i class="fas fa-tractor text-green-600 text-2xl mr-2"></i>
+                    <span class="text-xl font-bold text-green-800">AMA FarmConnect</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-green-600 transition">Home</a>
+                    <a href="#marketplace" class="text-gray-700 hover:text-green-600 transition">Marketplace</a>
+                    <a href="#how-it-works" class="text-gray-700 hover:text-green-600 transition">How It Works</a>
+                    <a href="Signin.html"
+                        class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition">
+                        Sign In
+                    </a>
+                    <a href="#"
+                        class="border border-green-600 text-green-600 px-4 py-2 rounded-lg hover:bg-green-50 transition">
+                        Sign Up
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-green-50 to-amber-50 py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div>
+                    <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-6">
+                        Fresh From Farm
+                        <span class="text-green-600">to Your Table</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Connect directly with local farmers. Get the freshest produce while supporting your local
+                        agricultural community.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="marketPlace.html"
+                            class="bg-green-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-700 transition text-center">
+                            <i class="fas fa-shopping-basket mr-2"></i>
+                            Shop Fresh Produce
+                        </a>
+                        <a href="#"
+                            class="border border-green-600 text-green-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-green-50 transition text-center">
+                            <i class="fas fa-seedling mr-2"></i>
+                            Sell Your Products
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3SIaROY61dwNrwZWT43Ao8nrk-K73DM4eXg&s"
+                        alt="Fresh vegetables" class="rounded-2xl shadow-2xl w-[550px] h-auto">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="flex items-center space-x-4">
+                            <div class="bg-green-100 p-3 rounded-full">
+                                <i class="fas fa-users text-green-600 text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-2xl font-bold text-gray-800">500+</p>
+                                <p class="text-gray-600">Active Farmers</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">How It Works</h2>
+                <p class="text-gray-600 text-lg">Simple steps to get fresh produce directly from farmers</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="text-center p-6">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-search text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">1. Browse & Discover</h3>
+                    <p class="text-gray-600">Explore fresh produce from local farmers in your area. Filter by location,
+                        price, and availability.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center p-6">
+                    <div class="bg-amber-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shopping-cart text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">2. Order Directly</h3>
+                    <p class="text-gray-600">Place orders directly with farmers. Chat with them to discuss details and
+                        arrange pickup.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center p-6">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-truck text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">3. Fresh Delivery</h3>
+                    <p class="text-gray-600">Get your fresh produce delivered or pick up directly from the farm. Enjoy
+                        farm-fresh quality!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marketplace Preview -->
+    <section id="marketplace" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Fresh From Our Farms</h2>
+                <p class="text-gray-600 text-lg">Discover the best local produce available now</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="flex flex-wrap gap-4 justify-center mb-8">
+                <button
+                    class="bg-green-600 text-white px-6 py-2 rounded-full hover:bg-green-700 transition">All</button>
+                <button
+                    class="bg-white text-gray-700 px-6 py-2 rounded-full border hover:border-green-600 transition">Vegetables</button>
+                <button
+                    class="bg-white text-gray-700 px-6 py-2 rounded-full border hover:border-green-600 transition">Fruits</button>
+                <button
+                    class="bg-white text-gray-700 px-6 py-2 rounded-full border hover:border-green-600 transition">Dairy</button>
+                <button
+                    class="bg-white text-gray-700 px-6 py-2 rounded-full border hover:border-green-600 transition">Grains</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Organic Tomatoes" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold">Organic Tomatoes</h3>
+                            <span class="bg-green-100 text-green-800 text-sm px-2 py-1 rounded">NGN2,000/kg</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Fresh organic tomatoes from Green Valley Farms</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.8</span>
+                            </div>
+                            <button
+                                class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="carrot.jpg" alt="Fresh Carrots" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold">Fresh Carrots</h3>
+                            <span class="bg-green-100 text-green-800 text-sm px-2 py-1 rounded">NGN500/kg</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Sweet and crunchy carrots from Sunny Side Farm</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.6</span>
+                            </div>
+                            <button
+                                class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Organic Apples" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold">Organic Apples</h3>
+                            <span class="bg-green-100 text-green-800 text-sm px-2 py-1 rounded">NGN5,000/kg</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Crisp organic apples from Mountain View Orchards</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.9</span>
+                            </div>
+                            <button
+                                class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                        alt="Fresh Milk" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-semibold">Fresh Milk</h3>
+                            <span class="bg-green-100 text-green-800 text-sm px-2 py-1 rounded">NGN1,700/L</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">Farm fresh milk from Happy Cows Dairy</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <span class="text-gray-600 ml-1">4.7</span>
+                            </div>
+                            <button
+                                class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition text-sm">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="marketPlace.html"
+                    class="bg-white text-green-600 border border-green-600 px-8 py-3 rounded-lg hover:bg-green-50 transition font-semibold">
+                    View All Products
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Farmer Showcase -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Farmer Content -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+                        For <span class="text-green-600">Farmers</span>
+                    </h2>
+                    <p class="text-gray-600 text-lg mb-6">
+                        Join our platform to reach more customers, get better prices for your produce, and build direct
+                        relationships with your buyers.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 text-xl mr-3"></i>
+                            <span>Reach thousands of local buyers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 text-xl mr-3"></i>
+                            <span>Set your own prices and manage inventory</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 text-xl mr-3"></i>
+                            <span>Direct communication with customers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-600 text-xl mr-3"></i>
+                            <span>Easy order and payment management</span>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#"
+                            class="bg-green-600 text-white px-8 py-4 rounded-lg hover:bg-green-700 transition font-semibold">
+                            <i class="fas fa-user-plus mr-2"></i>
+                            Join as Farmer
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Farmer Image -->
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Happy Farmer" class="rounded-2xl shadow-2xl">
+                    <div class="absolute -bottom-6 -right-6 bg-green-600 text-white p-6 rounded-2xl shadow-lg">
+                        <p class="text-2xl font-bold">95%</p>
+                        <p class="text-sm">Farmers Report<br>Increased Sales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-green-600">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                Ready to Experience Farm-Fresh Quality?
+            </h2>
+            <p class="text-green-100 text-lg mb-8">
+                Join thousands of customers and farmers who are already benefiting from direct farm-to-table
+                connections.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#"
+                    class="bg-white text-green-600 px-8 py-4 rounded-lg hover:bg-gray-100 transition font-semibold">
+                    Start Shopping Now
+                </a>
+                <a href="#"
+                    class="bg-transparent border border-white text-white px-8 py-4 rounded-lg hover:bg-green-700 transition font-semibold">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= IMPACT STATS ================= -->
+    <section class="py-16 bg-green-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-3xl font-bold text-green-600">2,500+</p>
+                    <p class="text-gray-600">Registered Farmers</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-3xl font-bold text-green-600">18+</p>
+                    <p class="text-gray-600">States Covered</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-3xl font-bold text-green-600">35,000+</p>
+                    <p class="text-gray-600">Orders Completed</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <p class="text-3xl font-bold text-green-600">92%</p>
+                    <p class="text-gray-600">Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED FARMERS ================= -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Meet Some of Our Farmers</h2>
+                <p class="text-gray-600">Trusted farmers supplying fresh food across Nigeria</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-50 p-6 rounded-xl shadow text-center">
+                    <img src="musty.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover mb-4">
+                    <h3 class="font-semibold">Alh. Musa Abdullahi</h3>
+                    <p class="text-sm text-gray-500">Rice Farmer • Kano</p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-xl shadow text-center">
+                    <img src="oga.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover mb-4">
+                    <h3 class="font-semibold">Alh. Abdulmuhaimin Muhammad</h3>
+                    <p class="text-sm text-gray-500">Vegetables • Oyo</p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-xl shadow text-center">
+                    <img src="musty.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover mb-4">
+                    <h3 class="font-semibold">Alh Mustapha</h3>
+                    <p class="text-sm text-gray-500">Yam Farmer • Benue</p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-xl shadow text-center">
+                    <img src="passport.jpeg" class="w-24 h-24 rounded-full mx-auto object-cover mb-4">
+                    <h3 class="font-semibold">Abdussalam M Hassan</h3>
+                    <p class="text-sm text-gray-500">Pepper & Tomatoes • Kaduna</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= POPULAR MARKETS ================= -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Popular Pickup Markets</h2>
+                <p class="text-gray-600">Choose locations closest to you</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold text-lg">Singer Market</h3>
+                    <p class="text-gray-500 text-sm">Kano Municipal</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold text-lg">Bodija Market</h3>
+                    <p class="text-gray-500 text-sm">Ibadan, Oyo</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold text-lg">Terminus Market</h3>
+                    <p class="text-gray-500 text-sm">Jos, Plateau</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What Buyers Say</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-gray-50 p-6 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4">
+                        “I now buy vegetables directly from farmers in Kano. Cheaper and fresher.”
+                    </p>
+                    <p class="font-semibold">— Sadiq M., Restaurant Owner</p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4">
+                        “No agents, no stress. I just call the farmer and arrange pickup.”
+                    </p>
+                    <p class="font-semibold">— Amina Y., Home Buyer</p>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4">
+                        “This platform helped me find bulk rice suppliers easily.”
+                    </p>
+                    <p class="font-semibold">— Chinedu O., Trader</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Frequently Asked Questions</h2>
+
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold mb-2">Is AMA FarmConnect free to use?</h3>
+                    <p class="text-gray-600">Yes. Browsing and contacting farmers is completely free.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold mb-2">How do I trust the farmers?</h3>
+                    <p class="text-gray-600">All farmers are verified before being listed on the platform.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow">
+                    <h3 class="font-semibold mb-2">Do you handle delivery?</h3>
+                    <p class="text-gray-600">Buyers and farmers agree on pickup or delivery directly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-tractor text-green-400 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold">AMA FarmConnect</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Connecting local farmers directly with consumers for fresh, sustainable produce.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="hover:text-white transition">Marketplace</a></li>
+                        <li><a href="#" class="hover:text-white transition">For Farmers</a></li>
+                        <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h3 class="font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            hello@amafarmconnect.com
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2"></i>
+                            +234 90-3908-9233
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            Fagge D1 Kano, Nigeria
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 AMA FarmConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Cart Button (Mobile) -->
+    <div class="fixed bottom-6 right-6 md:hidden">
+        <button class="bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700 transition">
+            <i class="fas fa-shopping-cart text-xl"></i>
+            <span
+                class="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-6 h-6 text-sm flex items-center justify-center">13</span>
+        </button>
+    </div>
+</body>
+
+</html>
